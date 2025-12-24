@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WhatsApp Scheduler</string>
+    <string name="home_title">My Scheduled Messages</string>
+    <string name="create_task">Create Task</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="message_to_send">Message to send</string>
+    <string name="enter_message">Enter your message</string>
+    <string name="add_attachment">Add attachment</string>
+    <string name="send_count">Number of times to send</string>
+    <string name="add_contact">Add contact</string>
+    <string name="select_contacts">Select Contacts</string>
+    <string name="search_contacts">Search contacts</string>
+    <string name="schedule_time">Schedule Time</string>
+    <string name="select_date_time">Select date and time</string>
+    <string name="save_task">Save Task</string>
+    <string name="delete_task">Delete</string>
+    <string name="enable_task">Enabled</string>
+    <string name="no_tasks">No tasks yet. Tap + to create one!</string>
+    <string name="permission_notification">Notification permission is required to alert you when messages are ready to send.</string>
+    <string name="permission_contacts">Contacts permission is needed to select WhatsApp contacts.</string>
+    <string name="permission_exact_alarm">Exact alarm permission is needed for precise scheduling.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="notification_title">Time to send message</string>
+    <string name="notification_text">Tap to open WhatsApp and send your message</string>
+    <string name="past_date_error">Cannot schedule in the past</string>
+    <string name="no_message_error">Please enter a message</string>
+    <string name="no_contacts_error">Please add at least one contact</string>
+    <string name="no_schedule_error">Please select a schedule time</string>
+    <string name="times_to_send">times</string>
+    <string name="scheduled_for">Scheduled for:</string>
+    <string name="recipients">Recipients:</string>
+    <string name="attachments">Attachments:</string>
+    <string name="schedule_mode">Scheduling Mode</string>
+    <string name="custom_times">Custom Times</string>
+    <string name="repeat_interval">Repeat Interval</string>
+    <string name="add_time">Add Time</string>
+    <string name="start_time">Start Time</string>
+    <string name="repeat_count">Repeat Count</string>
+    <string name="interval_minutes">Interval (minutes)</string>
+    <string name="enable_exact_alarms">Enable exact alarms in Settings for minute-precise scheduling</string>
+    <string name="go_to_settings">Go to Settings</string>
+    <string name="accessibility_service_description">WhatsApp Scheduler needs this service to automatically send messages in WhatsApp. It will only interact with WhatsApp when you have a scheduled message ready to send.</string>
+    <string name="enable_accessibility">Enable Auto-Send Service</string>
+    <string name="accessibility_enabled">Auto-send is enabled</string>
+    <string name="accessibility_disabled">Enable auto-send in Settings → Accessibility</string>
+</resources>

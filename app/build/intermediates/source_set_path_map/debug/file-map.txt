@@ -1,0 +1,62 @@
+com.whatsappscheduler.app-jetified-lifecycle-viewmodel-savedstate-2.6.2-0 C:\Users\Legion\.gradle\caches\transforms-3\0ba71570360cf17d9a7ddbb4342d0262\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\res
+com.whatsappscheduler.app-lifecycle-livedata-core-2.6.2-1 C:\Users\Legion\.gradle\caches\transforms-3\18388ce0cf2981fec72cae43900aada9\transformed\lifecycle-livedata-core-2.6.2\res
+com.whatsappscheduler.app-jetified-ui-release-2 C:\Users\Legion\.gradle\caches\transforms-3\1b71c47ba11dd0e0002c964c56c3bb43\transformed\jetified-ui-release\res
+com.whatsappscheduler.app-jetified-ui-test-manifest-1.5.4-3 C:\Users\Legion\.gradle\caches\transforms-3\2102f9d01153f986d5142f3ea27f299d\transformed\jetified-ui-test-manifest-1.5.4\res
+com.whatsappscheduler.app-jetified-foundation-layout-release-4 C:\Users\Legion\.gradle\caches\transforms-3\25ef82fcb153c151662bf078b600f1ab\transformed\jetified-foundation-layout-release\res
+com.whatsappscheduler.app-jetified-ui-tooling-data-release-5 C:\Users\Legion\.gradle\caches\transforms-3\270de9b8d4971e2891d9643c11a47fcc\transformed\jetified-ui-tooling-data-release\res
+com.whatsappscheduler.app-work-runtime-2.9.0-6 C:\Users\Legion\.gradle\caches\transforms-3\2dc86c5e8d37e434d501669ed3235dea\transformed\work-runtime-2.9.0\res
+com.whatsappscheduler.app-jetified-ui-unit-release-7 C:\Users\Legion\.gradle\caches\transforms-3\3200789be62e03c0c502eab3ba73bc26\transformed\jetified-ui-unit-release\res
+com.whatsappscheduler.app-work-runtime-ktx-2.9.0-8 C:\Users\Legion\.gradle\caches\transforms-3\3588eea401dd36ddc2066735feb5ae98\transformed\work-runtime-ktx-2.9.0\res
+com.whatsappscheduler.app-jetified-lifecycle-process-2.6.2-9 C:\Users\Legion\.gradle\caches\transforms-3\376aad1c5174dddb30b35dbd4b67b2a6\transformed\jetified-lifecycle-process-2.6.2\res
+com.whatsappscheduler.app-jetified-ui-tooling-release-10 C:\Users\Legion\.gradle\caches\transforms-3\378e8e2ae57ad5b285997efc8c893eb6\transformed\jetified-ui-tooling-release\res
+com.whatsappscheduler.app-jetified-runtime-release-11 C:\Users\Legion\.gradle\caches\transforms-3\3eabf6a8f697554b43f7788939e867e1\transformed\jetified-runtime-release\res
+com.whatsappscheduler.app-jetified-emoji2-1.4.0-12 C:\Users\Legion\.gradle\caches\transforms-3\3f32cf20663e5d814c65cfa60fa1e97e\transformed\jetified-emoji2-1.4.0\res
+com.whatsappscheduler.app-jetified-savedstate-ktx-1.2.1-13 C:\Users\Legion\.gradle\caches\transforms-3\43c3805d8d212338140066fd1ba35a08\transformed\jetified-savedstate-ktx-1.2.1\res
+com.whatsappscheduler.app-jetified-lifecycle-runtime-ktx-2.6.2-14 C:\Users\Legion\.gradle\caches\transforms-3\45a18da150842da67f1571e0bd239b63\transformed\jetified-lifecycle-runtime-ktx-2.6.2\res
+com.whatsappscheduler.app-jetified-profileinstaller-1.3.0-15 C:\Users\Legion\.gradle\caches\transforms-3\49314deaafd8058f7b6de8e9998e097d\transformed\jetified-profileinstaller-1.3.0\res
+com.whatsappscheduler.app-sqlite-2.4.0-16 C:\Users\Legion\.gradle\caches\transforms-3\4d28d549efcec756568a8dcee9440957\transformed\sqlite-2.4.0\res
+com.whatsappscheduler.app-jetified-animation-release-17 C:\Users\Legion\.gradle\caches\transforms-3\4e8fbfabb5110cc47693b99af519a177\transformed\jetified-animation-release\res
+com.whatsappscheduler.app-jetified-activity-1.8.1-18 C:\Users\Legion\.gradle\caches\transforms-3\52b3220561fa6c18ead103f642b1c250\transformed\jetified-activity-1.8.1\res
+com.whatsappscheduler.app-jetified-material-ripple-release-19 C:\Users\Legion\.gradle\caches\transforms-3\6665b26fd5cfdf645e2a3fdd9a1a688b\transformed\jetified-material-ripple-release\res
+com.whatsappscheduler.app-core-1.12.0-20 C:\Users\Legion\.gradle\caches\transforms-3\6997e79772870a03479846901546e16c\transformed\core-1.12.0\res
+com.whatsappscheduler.app-room-runtime-2.6.1-21 C:\Users\Legion\.gradle\caches\transforms-3\6eef28adb95e657e8682cc1b0d8a66fa\transformed\room-runtime-2.6.1\res
+com.whatsappscheduler.app-jetified-material-icons-extended-release-22 C:\Users\Legion\.gradle\caches\transforms-3\719d31d92b409e45392168a516fcd883\transformed\jetified-material-icons-extended-release\res
+com.whatsappscheduler.app-jetified-material3-1.1.2-23 C:\Users\Legion\.gradle\caches\transforms-3\72836164e2253ab4c59159ea60982d03\transformed\jetified-material3-1.1.2\res
+com.whatsappscheduler.app-jetified-ui-util-release-24 C:\Users\Legion\.gradle\caches\transforms-3\73462a931c9aaa3fa5b24c6743d63afc\transformed\jetified-ui-util-release\res
+com.whatsappscheduler.app-sqlite-framework-2.4.0-25 C:\Users\Legion\.gradle\caches\transforms-3\7a5c81dea5364d42a723e3667e2dc60f\transformed\sqlite-framework-2.4.0\res
+com.whatsappscheduler.app-jetified-room-ktx-2.6.1-26 C:\Users\Legion\.gradle\caches\transforms-3\804caec000628507f32c4e20a45b35b6\transformed\jetified-room-ktx-2.6.1\res
+com.whatsappscheduler.app-jetified-material-icons-core-release-27 C:\Users\Legion\.gradle\caches\transforms-3\853c63f025b3c29030e9b3ff08fbf01a\transformed\jetified-material-icons-core-release\res
+com.whatsappscheduler.app-navigation-common-ktx-2.7.5-28 C:\Users\Legion\.gradle\caches\transforms-3\8fb1ef2b3df5f39807b7ed1c2b0acb48\transformed\navigation-common-ktx-2.7.5\res
+com.whatsappscheduler.app-jetified-ui-geometry-release-29 C:\Users\Legion\.gradle\caches\transforms-3\939a3bff766b2a79d00ea14df12ec198\transformed\jetified-ui-geometry-release\res
+com.whatsappscheduler.app-jetified-ui-graphics-release-30 C:\Users\Legion\.gradle\caches\transforms-3\9a5782c3d79e212e3dcd3423bf73321f\transformed\jetified-ui-graphics-release\res
+com.whatsappscheduler.app-jetified-animation-core-release-31 C:\Users\Legion\.gradle\caches\transforms-3\9b6692096af047cd52476ae564b2b0fa\transformed\jetified-animation-core-release\res
+com.whatsappscheduler.app-jetified-material-release-32 C:\Users\Legion\.gradle\caches\transforms-3\9edeff3aea652f18406b2d422b3377c8\transformed\jetified-material-release\res
+com.whatsappscheduler.app-jetified-startup-runtime-1.1.1-33 C:\Users\Legion\.gradle\caches\transforms-3\9f292f762dcba221c33b4232e0be1839\transformed\jetified-startup-runtime-1.1.1\res
+com.whatsappscheduler.app-navigation-runtime-2.7.5-34 C:\Users\Legion\.gradle\caches\transforms-3\a2c57c109475b9f3c0842a7bcd931bb3\transformed\navigation-runtime-2.7.5\res
+com.whatsappscheduler.app-jetified-navigation-compose-2.7.5-35 C:\Users\Legion\.gradle\caches\transforms-3\a515314487433519bda471d9066386d9\transformed\jetified-navigation-compose-2.7.5\res
+com.whatsappscheduler.app-jetified-annotation-experimental-1.3.0-36 C:\Users\Legion\.gradle\caches\transforms-3\a92637bab46001d7e93463f083afad34\transformed\jetified-annotation-experimental-1.3.0\res
+com.whatsappscheduler.app-lifecycle-livedata-2.6.2-37 C:\Users\Legion\.gradle\caches\transforms-3\ae44d231de69d77e8c976ea554a6e14c\transformed\lifecycle-livedata-2.6.2\res
+com.whatsappscheduler.app-jetified-foundation-release-38 C:\Users\Legion\.gradle\caches\transforms-3\b369c536d600d2cbad928825a5e58ade\transformed\jetified-foundation-release\res
+com.whatsappscheduler.app-jetified-runtime-saveable-release-39 C:\Users\Legion\.gradle\caches\transforms-3\b8ee8e83e025d5ab8d75c30c89bb6116\transformed\jetified-runtime-saveable-release\res
+com.whatsappscheduler.app-jetified-savedstate-1.2.1-40 C:\Users\Legion\.gradle\caches\transforms-3\bb567a1a707d7480386673a1bf65f043\transformed\jetified-savedstate-1.2.1\res
+com.whatsappscheduler.app-jetified-ui-text-release-41 C:\Users\Legion\.gradle\caches\transforms-3\c23413d95da3305ecebef94d4de32fba\transformed\jetified-ui-text-release\res
+com.whatsappscheduler.app-jetified-lifecycle-runtime-compose-2.6.2-42 C:\Users\Legion\.gradle\caches\transforms-3\c2908a3bffc7e8331cbf9f963e3427cc\transformed\jetified-lifecycle-runtime-compose-2.6.2\res
+com.whatsappscheduler.app-navigation-runtime-ktx-2.7.5-43 C:\Users\Legion\.gradle\caches\transforms-3\c3dd78d75c127710c0d487de27f49e8b\transformed\navigation-runtime-ktx-2.7.5\res
+com.whatsappscheduler.app-jetified-customview-poolingcontainer-1.0.0-44 C:\Users\Legion\.gradle\caches\transforms-3\cc025ac7fc96d5096217ff71e898945e\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.whatsappscheduler.app-jetified-ui-tooling-preview-release-45 C:\Users\Legion\.gradle\caches\transforms-3\cf76ca05f92ca7f0e847ba5ee833ba74\transformed\jetified-ui-tooling-preview-release\res
+com.whatsappscheduler.app-lifecycle-viewmodel-2.6.2-46 C:\Users\Legion\.gradle\caches\transforms-3\d2ee1c48eec23bacf4b05f033363fecd\transformed\lifecycle-viewmodel-2.6.2\res
+com.whatsappscheduler.app-jetified-activity-compose-1.8.1-47 C:\Users\Legion\.gradle\caches\transforms-3\d3c93f13cb20a592aebc8e31ba711a52\transformed\jetified-activity-compose-1.8.1\res
+com.whatsappscheduler.app-core-runtime-2.2.0-48 C:\Users\Legion\.gradle\caches\transforms-3\d3efb967cdf035af69445b47d34794f3\transformed\core-runtime-2.2.0\res
+com.whatsappscheduler.app-jetified-activity-ktx-1.8.1-49 C:\Users\Legion\.gradle\caches\transforms-3\de34e08fdfc79ced527f2857f20abb12\transformed\jetified-activity-ktx-1.8.1\res
+com.whatsappscheduler.app-jetified-lifecycle-viewmodel-ktx-2.6.2-50 C:\Users\Legion\.gradle\caches\transforms-3\e20fd1fcb6be969e7084850b5e4599b8\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\res
+com.whatsappscheduler.app-lifecycle-runtime-2.6.2-51 C:\Users\Legion\.gradle\caches\transforms-3\f2b2326aa1b7e286a773b4f349453d24\transformed\lifecycle-runtime-2.6.2\res
+com.whatsappscheduler.app-jetified-lifecycle-viewmodel-compose-2.6.2-52 C:\Users\Legion\.gradle\caches\transforms-3\f878ef2e352322c6f54322783b9705c4\transformed\jetified-lifecycle-viewmodel-compose-2.6.2\res
+com.whatsappscheduler.app-navigation-common-2.7.5-53 C:\Users\Legion\.gradle\caches\transforms-3\fce1a3fa56fbe0451d302223ae2c2b46\transformed\navigation-common-2.7.5\res
+com.whatsappscheduler.app-jetified-core-ktx-1.12.0-54 C:\Users\Legion\.gradle\caches\transforms-3\fd7bf51a55298381aacb8bd93fd0666c\transformed\jetified-core-ktx-1.12.0\res
+com.whatsappscheduler.app-jetified-lifecycle-service-2.6.2-55 C:\Users\Legion\.gradle\caches\transforms-3\fffdf4682a9c55634e8d03306a4880c6\transformed\jetified-lifecycle-service-2.6.2\res
+com.whatsappscheduler.app-resValues-56 D:\VScodeProjects\automate sender\app\build\generated\res\resValues\debug
+com.whatsappscheduler.app-mergeDebugResources-57 D:\VScodeProjects\automate sender\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.whatsappscheduler.app-mergeDebugResources-58 D:\VScodeProjects\automate sender\app\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.whatsappscheduler.app-merged_res-59 D:\VScodeProjects\automate sender\app\build\intermediates\merged_res\debug
+com.whatsappscheduler.app-debug-60 D:\VScodeProjects\automate sender\app\src\debug\res
+com.whatsappscheduler.app-main-61 D:\VScodeProjects\automate sender\app\src\main\res
